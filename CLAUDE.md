@@ -17,5 +17,5 @@ One markdown file per test, filed under a folder named for the capability being 
 named `YYYY-MM-DD-<what-was-compared>.md`. Write up the method and the inputs, not just
 the verdict, since the point of publishing is that someone else can repeat it.
 
-Transcription runs use the tooling in `$GITHUB/utils/transcription-tools/`
-(mlx-whisper large-v3-turbo is the local default).
+Transcription runs use mlx-whisper (`mlx-community/whisper-large-v3-turbo`) as the
+local default, with vanilla Whisper as the comparison fallback.
